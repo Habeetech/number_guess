@@ -8,7 +8,7 @@ number_guess () {
 
   USER=$($PSQL "SELECT username FROM users WHERE username='$USERNAME'")
 
-  if [[ -z $USER ]]
+  if [[ -z $USE-R ]]
   then
     $PSQL "INSERT INTO users (username) VALUES ('$USERNAME')"
     USER_ID=$($PSQL "SELECT user_id FROM users WHERE username='$USERNAME'")
